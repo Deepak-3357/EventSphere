@@ -1,16 +1,22 @@
 # EventSphere – Campus Event Management Portal
 
-\<p align="center">
-&#x20; \<img src="./homepage.png" width="100%" alt="EventSphere Homepage">
-\</p>
+![EventSphere Homepage](./homepage.png)
 
-\<p align="center">
-&#x20; \<strong>Your Campus. Your Events. Your Community.\</strong>
-\</p>
+<p align="center">
+  <strong>Your Campus. Your Events. Your Community.</strong>
+</p>
 
-\<p align="center">   \<a href="[https://eventsphere-395t.onrender.com/](https://eventsphere-395t.onrender.com/)">🌐 Visit Live Website\</a> |   \<a href="[https://github.com/Deepak-3357/EventSphere](https://github.com/Deepak-3357/EventSphere)">GitHub Repository\</a> \</p>
+<p align="center">
+  <a href="https://eventsphere-395t.onrender.com/">🌐 Visit Live Website</a> ·
+  <a href="https://github.com/Deepak-3357/EventSphere">GitHub Repository</a>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Backend-blue?logo=python](https://img.shields.io/badge/Python-Backend-blue?logo=python)" alt="Python">   \<img src="[https://img.shields.io/badge/Flask-Framework-black?logo=flask](https://img.shields.io/badge/Flask-Framework-black?logo=flask)" alt="Flask">   \<img src="[https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript](https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)" alt="PostgreSQL">   \<img src="[https://img.shields.io/badge/Supabase-Platform-3FCF8E?logo=supabase](https://img.shields.io/badge/Supabase-Platform-3FCF8E?logo=supabase)" alt="Supabase">   \<img src="[https://img.shields.io/badge/Deployed%20on-Render-purple?logo=render](https://img.shields.io/badge/Deployed%20on-Render-purple?logo=render)" alt="Render"> \</p>
+![Python](https://img.shields.io/badge/Python-Backend-blue?logo=python)
+![Flask](https://img.shields.io/badge/Flask-Framework-black?logo=flask)
+![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)
+![Supabase](https://img.shields.io/badge/Supabase-Platform-3FCF8E?logo=supabase)
+![Render](https://img.shields.io/badge/Deployed_on-Render-purple?logo=render)
 
 ---
 
@@ -31,69 +37,63 @@ Students can discover and register for campus events, organizers can create and 
 
 ## 👥 User Roles
 
-| Role      | Responsibilities                                                     |
-| --------- | -------------------------------------------------------------------- |
-| Student   | Discover events, register, view registrations and access OD letters. |
-| Organizer | Create, update, publish and manage events and registrations.         |
-| Admin     | Manage users, roles, events and system operations.                   |
+| Role | Responsibilities |
+|---|---|
+| Student | Discover events, register, view registrations and access OD letters. |
+| Organizer | Create, update, publish and manage events and registrations. |
+| Admin | Manage users, roles, events and system operations. |
 
 ## ✨ Key Features
 
 ### Event Management
-
 - Create, update and manage campus events.
 - Publish and cancel events.
 - Browse published events.
 - Search and filter events.
 
 ### Student Registration
-
 - Online event registration.
 - Registration management.
 - Duplicate registration prevention.
 - Capacity and deadline validation.
 
 ### Role-Based Dashboards
-
 - Separate student, organizer and administrator dashboards.
 - Role-based access control.
 - Protected application operations.
 
 ### Notification Management
-
 - System notifications.
 - Event-related notifications.
 - Registration-related updates.
 
 ### OD Letter Management
-
 - Generate downloadable OD letters.
 - Unique OD letter reference numbers.
 - QR-based OD letter verification.
 - PDF document generation.
 
 ### Attendance Management
-
 - Event attendance tracking.
 - QR-based attendance functionality.
 
 ## 🛠️ Technology Stack
 
-| Layer             | Technologies             | Purpose                              |
-| ----------------- | ------------------------ | ------------------------------------ |
-| Frontend          | HTML5, CSS3, JavaScript  | User interface and interactions      |
-| UI Framework      | Bootstrap                | Responsive UI components             |
-| Backend           | Python, Flask            | Server-side programming              |
-| API Communication | REST API, HTTPS          | Frontend-backend communication       |
-| Data Format       | JSON                     | Data exchange                        |
-| Database          | PostgreSQL               | Relational data management           |
-| Backend Platform  | Supabase                 | Database, authentication and storage |
-| Authentication    | Supabase Auth            | User authentication                  |
-| Database Security | Row-Level Security (RLS) | Data access control                  |
-| PDF Generation    | ReportLab                | OD letter generation                 |
-| QR Generation     | Python qrcode            | QR code generation                   |
-| Version Control   | Git, GitHub              | Source code management               |
-| Deployment        | Render                   | Frontend and backend hosting         |
+| Layer | Technologies | Purpose |
+|---|---|---|
+| Frontend | HTML5, CSS3, JavaScript | User interface and interactions |
+| UI Framework | Bootstrap | Responsive UI components |
+| Backend | Python, Flask | Server-side programming |
+| API Communication | REST API, HTTPS | Frontend-backend communication |
+| Data Format | JSON | Data exchange |
+| Database | PostgreSQL | Relational data management |
+| Backend Platform | Supabase | Database, authentication and storage |
+| Authentication | Supabase Auth | User authentication |
+| Database Security | Row-Level Security (RLS) | Data access control |
+| PDF Generation | ReportLab | OD letter generation |
+| QR Generation | Python qrcode | QR code generation |
+| Version Control | Git, GitHub | Source code management |
+| Deployment | Render | Frontend and backend hosting |
 
 ## 🏗️ System Architecture
 
@@ -132,17 +132,13 @@ Row-Level Security (RLS) policies help enforce database-level access restriction
 
 ## 🚀 Live Deployment
 
-| Component   | Platform | URL                                                          |
-| ----------- | -------- | ------------------------------------------------------------ |
-| Frontend    | Render   | [Open Website](https://eventsphere-395t.onrender.com/)       |
-| Backend API | Render   | [Backend URL](https://eventspherebackend-azkp.onrender.com/) |
-| Database    | Supabase | PostgreSQL                                                   |
+| Component | Platform | URL |
+|---|---|---|
+| Frontend | Render | [Open Website](https://eventsphere-395t.onrender.com/) |
+| Backend API | Render | [Backend API](https://eventspherebackend-azkp.onrender.com/) |
+| Database | Supabase | PostgreSQL |
 
-\<p align="center">
-&#x20; \<a href="[https://eventsphere-395t.onrender.com/](https://eventsphere-395t.onrender.com/)">
-&#x20;   \<strong>🚀 Explore EventSphere\</strong>
-&#x20; \</a>
-\</p>
+**Explore the live application:** [EventSphere](https://eventsphere-395t.onrender.com/)
 
 ## ⚙️ Local Development Setup
 
@@ -219,10 +215,8 @@ Developed as an academic capstone project.
 
 ## 📄 License
 
-Developed for academic and educational purposes. An appropriate open-source license should be added before permitting external reuse or redistribution.
+This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for details.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>EventSphere – Your Campus. Your Events. Your Community.\</strong>
-\</p>
+**EventSphere – Your Campus. Your Events. Your Community.**
