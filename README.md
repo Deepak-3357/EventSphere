@@ -1,27 +1,31 @@
 # EventSphere – Campus Event Management Portal
 
-\<p align="center">   \<img src="./homepage.png" width="100%" alt="EventSphere Homepage"> \</p>
+\<p align="center">
+&#x20; \<img src="./homepage.png" width="100%" alt="EventSphere Homepage">
+\</p>
 
-\<p align="center">   \<strong>Your Campus. Your Events. Your Community.\</strong> \</p>
+\<p align="center">
+&#x20; \<strong>Your Campus. Your Events. Your Community.\</strong>
+\</p>
 
-\<p align="center">   \<a href="[https://eventsphere-395t.onrender.com/](https://eventsphere-395t.onrender.com/)">🌐 Visit Live Website\</a>   \&nbsp; | \&nbsp;   \<a href="[https://github.com/Deepak-3357/EventSphere](https://github.com/Deepak-3357/EventSphere)">GitHub Repository\</a> \</p>
+\<p align="center">   \<a href="[https://eventsphere-395t.onrender.com/](https://eventsphere-395t.onrender.com/)">🌐 Visit Live Website\</a> |   \<a href="[https://github.com/Deepak-3357/EventSphere](https://github.com/Deepak-3357/EventSphere)">GitHub Repository\</a> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Backend-blue?logo=python](https://img.shields.io/badge/Python-Backend-blue?logo=python)">   \<img src="[https://img.shields.io/badge/Flask-Framework-black?logo=flask](https://img.shields.io/badge/Flask-Framework-black?logo=flask)">   \<img src="[https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript](https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript)">   \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)">   \<img src="[https://img.shields.io/badge/Supabase-Platform-3FCF8E?logo=supabase](https://img.shields.io/badge/Supabase-Platform-3FCF8E?logo=supabase)">   \<img src="[https://img.shields.io/badge/Deployed%20on-Render-purple?logo=render](https://img.shields.io/badge/Deployed%20on-Render-purple?logo=render)"> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Backend-blue?logo=python](https://img.shields.io/badge/Python-Backend-blue?logo=python)" alt="Python">   \<img src="[https://img.shields.io/badge/Flask-Framework-black?logo=flask](https://img.shields.io/badge/Flask-Framework-black?logo=flask)" alt="Flask">   \<img src="[https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript](https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)" alt="PostgreSQL">   \<img src="[https://img.shields.io/badge/Supabase-Platform-3FCF8E?logo=supabase](https://img.shields.io/badge/Supabase-Platform-3FCF8E?logo=supabase)" alt="Supabase">   \<img src="[https://img.shields.io/badge/Deployed%20on-Render-purple?logo=render](https://img.shields.io/badge/Deployed%20on-Render-purple?logo=render)" alt="Render"> \</p>
+
+---
 
 ## 📌 About EventSphere
 
 EventSphere is a web-based Campus Event Management Portal designed to centralize and simplify event-related activities within an educational institution.
 
-The platform provides a common environment where students can discover and register for campus events, organizers can create and manage events, and administrators can oversee users and system activities.
-
-It aims to reduce manual event-management processes and provide a structured digital experience for campus communities.
+Students can discover and register for campus events, organizers can create and manage events, and administrators can oversee users and system activities.
 
 ## 🎯 Objectives
 
 - Centralize campus event information.
 - Simplify event creation and management.
 - Enable online student registration.
-- Provide role-based access to platform features.
+- Provide role-based access.
 - Improve communication through notifications.
 - Digitize On-Duty (OD) letter generation and verification.
 
@@ -47,11 +51,11 @@ It aims to reduce manual event-management processes and provide a structured dig
 - Online event registration.
 - Registration management.
 - Duplicate registration prevention.
-- Registration capacity and deadline validation.
+- Capacity and deadline validation.
 
 ### Role-Based Dashboards
 
-- Separate dashboards for students, organizers and administrators.
+- Separate student, organizer and administrator dashboards.
 - Role-based access control.
 - Protected application operations.
 
@@ -75,21 +79,21 @@ It aims to reduce manual event-management processes and provide a structured dig
 
 ## 🛠️ Technology Stack
 
-| Layer             | Technologies             | Purpose                                       |
-| ----------------- | ------------------------ | --------------------------------------------- |
-| Frontend          | HTML5, CSS3, JavaScript  | User interface and interactions               |
-| UI Framework      | Bootstrap                | Responsive UI components                      |
-| Backend           | Python, Flask            | Server-side programming and application logic |
-| API Communication | REST API, HTTPS          | Frontend-backend communication                |
-| Data Format       | JSON                     | Data exchange                                 |
-| Database          | PostgreSQL               | Relational data management                    |
-| Backend Platform  | Supabase                 | Database, authentication and storage          |
-| Authentication    | Supabase Auth            | User authentication                           |
-| Database Security | Row-Level Security (RLS) | Data access control                           |
-| PDF Generation    | ReportLab                | OD letter generation                          |
-| QR Generation     | Python qrcode            | QR code generation                            |
-| Version Control   | Git, GitHub              | Source code management                        |
-| Deployment        | Render                   | Frontend and backend hosting                  |
+| Layer             | Technologies             | Purpose                              |
+| ----------------- | ------------------------ | ------------------------------------ |
+| Frontend          | HTML5, CSS3, JavaScript  | User interface and interactions      |
+| UI Framework      | Bootstrap                | Responsive UI components             |
+| Backend           | Python, Flask            | Server-side programming              |
+| API Communication | REST API, HTTPS          | Frontend-backend communication       |
+| Data Format       | JSON                     | Data exchange                        |
+| Database          | PostgreSQL               | Relational data management           |
+| Backend Platform  | Supabase                 | Database, authentication and storage |
+| Authentication    | Supabase Auth            | User authentication                  |
+| Database Security | Row-Level Security (RLS) | Data access control                  |
+| PDF Generation    | ReportLab                | OD letter generation                 |
+| QR Generation     | Python qrcode            | QR code generation                   |
+| Version Control   | Git, GitHub              | Source code management               |
+| Deployment        | Render                   | Frontend and backend hosting         |
 
 ## 🏗️ System Architecture
 
@@ -128,13 +132,17 @@ Row-Level Security (RLS) policies help enforce database-level access restriction
 
 ## 🚀 Live Deployment
 
-| Component   | Platform | URL                                                                                            |
-| ----------- | -------- | ---------------------------------------------------------------------------------------------- |
-| Frontend    | Render   | [https://eventsphere-395t.onrender.com/](https://eventsphere-395t.onrender.com/)               |
-| Backend API | Render   | [https://eventspherebackend-azkp.onrender.com/](https://eventspherebackend-azkp.onrender.com/) |
-| Database    | Supabase | PostgreSQL                                                                                     |
+| Component   | Platform | URL                                                          |
+| ----------- | -------- | ------------------------------------------------------------ |
+| Frontend    | Render   | [Open Website](https://eventsphere-395t.onrender.com/)       |
+| Backend API | Render   | [Backend URL](https://eventspherebackend-azkp.onrender.com/) |
+| Database    | Supabase | PostgreSQL                                                   |
 
-**Explore EventSphere:** [https://eventsphere-395t.onrender.com/](https://eventsphere-395t.onrender.com/)
+\<p align="center">
+&#x20; \<a href="[https://eventsphere-395t.onrender.com/](https://eventsphere-395t.onrender.com/)">
+&#x20;   \<strong>🚀 Explore EventSphere\</strong>
+&#x20; \</a>
+\</p>
 
 ## ⚙️ Local Development Setup
 
@@ -158,7 +166,7 @@ cd EventSphere
 python -m venv venv
 ```
 
-Activate it on Windows:
+Activate on Windows:
 
 ```bash
 venv\Scripts\activate
@@ -184,9 +192,7 @@ Follow the Flask application entry point and frontend local-serving instructions
 
 ## 🧪 Testing
 
-The project has undergone local automated verification.
-
-Previously reported results:
+Previously reported local verification:
 
 - 82 tests passed.
 - 7 integration tests skipped because they require explicit local database opt-in.
