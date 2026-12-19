@@ -1,6 +1,6 @@
 # EventSphere – Campus Event Management Portal
 
-\<p align="center">   \<img src="homepage.png" width="100%" alt="EventSphere Homepage"> \</p>
+\<p align="center">   \<img src="./homepage.png" width="100%" alt="EventSphere Homepage"> \</p>
 
 \<p align="center">   \<strong>Your Campus. Your Events. Your Community.\</strong> \</p>
 
